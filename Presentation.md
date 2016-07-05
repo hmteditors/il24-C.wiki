@@ -43,9 +43,10 @@ Other critics argue that γυναικα should be in the possessive (genitive) f
 
 ##Examples
 
- Ἕλληνα στρατὸν ἀντι Ἑλληνικον καὶ ανον ῆθος ἀντι τοῦ ανινον καὶ Ἑλλάδα διάλεκτον
-
 Greek person army vs. Greek army; person custom vs. human custom; Greece dialect vs. Greek dialect.
+
+>Ἕλληνα στρατὸν ἀντι Ἑλληνικον καὶ ανον ῆθος ἀντι τοῦ ανινον καὶ Ἑλλάδα διάλεκτον
+
 
 <!--
 
