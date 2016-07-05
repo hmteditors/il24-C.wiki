@@ -57,6 +57,8 @@ Some critics are saying that "woman," "human," and "mortal" are synonymous but o
 
 ---
 
+##Second Scholion
+
 >ἡ διπλῆ, ὅτι ἀντι τοῦ γυναικὸς μαζόν Ὁμηρικὸν δὲ τὸ εθος ὣς τὴν μὲν πρύμνην ἄμφεπε
 
 The diple [is here] because instead of "the woman's breast" [we in fact read "the woman breast"]. The practice is Homeric, for example: 'fire seized it [the ship], the stern' (Iliad 16.124)
