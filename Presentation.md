@@ -1,4 +1,4 @@
-# Conflicting Aruguments
+# Conflicting Arguments
 
 Katie Middleton, Andrew Smith, & Julia Spiegel
 
