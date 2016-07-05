@@ -1,4 +1,4 @@
-# Double Accusative in Homeric Custom
+# Conflicting Aruguments
 
 Katie Middleton, Andrew Smith, & Julia Spiegel
 
