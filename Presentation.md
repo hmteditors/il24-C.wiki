@@ -3,10 +3,13 @@
 Katie Middleton, Andrew Smith, & Julia Spiegel
 
 ---
+
 ![Top main scholia from 312r][il24]
 
 [il24]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.206,0.0781,0.663,0.0848&amp;WID=9000&amp;CVT=JPEG	"Main Top Scholia 312r"
+
 ---
+
 The gods have been debating whether or not to snatch away Hector's body to aid the Trojans. Hera does not like this idea and is arguing with Apollo, leading to a comparison of Hector and Achilles, pointing out Hector's mortality.
 
 ![Main text][il24.58]
@@ -31,7 +34,9 @@ The diple because instead of the possessive it is Homeric custom to be 'the woma
 [il16]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA208RN-0379.tif&amp;RGN=0.18,0.6509,0.32,0.024&amp;WID=9000&amp;CVT=JPEG	"Aristarchus Reference"
 
 ---
+
 'Heeeey diple' - Aristarchus
+
 ![Diple][il24.58d]
 
 [il24.58d]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.203,0.256,0.015,0.012&amp;WID=100&amp;CVT=JPEG
