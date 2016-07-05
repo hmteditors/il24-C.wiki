@@ -23,7 +23,7 @@ The gods have been debating whether or not to snatch away Hector's body to aid t
 ---
 
 
-## Some critics
+## Some Critics
 
 Are   "woman," "human," and "mortal" synonymous?
 
