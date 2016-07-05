@@ -6,7 +6,7 @@ Katie Middleton, Andrew Smith, & Julia Spiegel
 
 ![Top main scholia from 312r][il24]
 
-[il24]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.206,0.0781,0.663,0.0848&amp;WID=9000&amp;CVT=JPEG
+[il24]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&RGN=0.206,0.0781,0.663,0.0848&WID=9000&CVT=JPEG
 
 ---
 
@@ -14,7 +14,7 @@ The gods have been debating whether or not to snatch away Hector's body to aid t
 
 ![Main text][il24.58]
 
-[il24.58]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.197,0.2508,0.431,0.024&amp;WID=9000&amp;CVT=JPEG	"Iliad 24.58"
+[il24.58]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&RGN=0.197,0.2508,0.431,0.024&WID=9000&CVT=JPEG	"Iliad 24.58"
 Hector is but mortal and suckled at a woman breast.
 
 ---
@@ -31,7 +31,7 @@ The diple because instead of the possessive it is Homeric custom to be 'the woma
 
 ![Referenced section from Aristarchus il16.124][il16]
 
-[il16]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA208RN-0379.tif&amp;RGN=0.18,0.6509,0.32,0.024&amp;WID=9000&amp;CVT=JPEG	"Aristarchus Reference"
+[il16]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA208RN-0379.tif&RGN=0.18,0.6509,0.32,0.024&WID=9000&CVT=JPEG	"Aristarchus Reference"
 
 ---
 
@@ -39,7 +39,7 @@ The diple because instead of the possessive it is Homeric custom to be 'the woma
 
 ![Diple][il24.58d]
 
-[il24.58d]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.203,0.256,0.015,0.012&amp;WID=100&amp;CVT=JPEG
+[il24.58d]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&RGN=0.203,0.256,0.015,0.012&WID=100&CVT=JPEG
 
 - What about this diple?
 
