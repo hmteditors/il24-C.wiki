@@ -23,25 +23,33 @@ The gods have been debating whether or not to snatch away Hector's body to aid t
 
 ## Some critics
 
-Are   "woman," "human," and "mortal" synonomous?
+Are   "woman," "human," and "mortal" synonymous?
 
 
->τοῦτο ἔνιοι τῶν κριτικῶν κατ συνωνυμίαν μεταλαμβάνουσι μεταλαμβανοντες HEY CHECK THIS! λέγοντες αὐτον εἶναι γυναῖκα καὶ ἄνθρωπον καὶ θνητόν, ὡς γίνεσθαι τοιοῦτον. Ἕκτωρ μὲν θνητὸς θνητὸν τε θήσατο μαζον
+>τοῦτο ἔνιοι τῶν κριτικῶν κατ συνωνυμίαν μεταλαμβάνουσι λέγοντες αὐτον εἶναι γυναῖκα καὶ ἄνθρωπον καὶ θνητόν, ὡς γίνεσθαι τοιοῦτον. Ἕκτωρ μὲν θνητὸς θνητὸν τε θήσατο μαζον
 
 
 
 
 ---
 
-## Examples of modern usage
+##Other Critics
 
-Attic and Doric speakers use the proper noun instead of the adjective.
+Other critics argue that γυναικα should be in the possessive (genitive) form.  Attic and Doric speakers use the proper noun instead of the adjective.
 
->ἄλλοι δὲ παρειλῆφθαι τὸ γυναῖκα ἀντι τοῦ κτητικοῦ γυναικεῖον· τοὺς δὲ Ἀττικοὺς καὶ Δωριέας τοῖς κυριωτέροις χρῆσθαι ἀντι κτητικων Ἕλληνα στρατὸν ἀντι Ἑλληνικον καὶ ανον ῆθος ἀντι τοῦ ανινον καὶ Ἑλλάδα διάλεκτον
+>ἄλλοι δὲ παρειλῆφθαι τὸ γυναῖκα ἀντι τοῦ κτητικοῦ γυναικεῖον· τοὺς δὲ Ἀττικοὺς καὶ Δωριέας τοῖς κυριωτέροις χρῆσθαι ἀντι κτητικων
+
+---
+
+##Examples
+
+ Ἕλληνα στρατὸν ἀντι Ἑλληνικον καὶ ανον ῆθος ἀντι τοῦ ανινον καὶ Ἑλλάδα διάλεκτον
+
+Greek person army vs. Greek army; person custom vs. human custom; Greece dialect vs. Greek dialect.
 
 <!--
 
-Some critics are saying that "woman," "human," and "mortal" are synonomous but others, including the Attics and the Dorics, are saying that it is more proper for γυναῖκα to be in the possessive (genitive) form. Examples: Greek person army vs. Greek army; person custom vs. human custom; Greece dialect vs. Greek dialect.
+Some critics are saying that "woman," "human," and "mortal" are synonymous but others, including the Attics and the Dorics, are saying that it is more proper for γυναῖκα to be in the possessive (genitive) form. Examples: Greek person army vs. Greek army; person custom vs. human custom; Greece dialect vs. Greek dialect.
 -->
 
 
@@ -59,7 +67,7 @@ The diple [is here] because instead of "the woman's breast" [we in fact read "th
 ---
 
 
-'Heeeey diple' - Aristarchus
+'Heeey diple' - Aristarchus
 
 
 ![Diple][il24.58d]
@@ -70,18 +78,23 @@ The diple [is here] because instead of "the woman's breast" [we in fact read "th
 
 
 - What about this diple?
-- Order of scholion
-  - Authorship
-  - History
 
 
 ---
 
-## Most important point?
+## Why two?
+
+- Order of scholion
+  - Authorship
+  - History
 
 ---
 
 
 ## What next?
+
+- Look for other examples
+  - in Venetus A and others
+
 
 ---
