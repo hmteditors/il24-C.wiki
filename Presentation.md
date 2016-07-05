@@ -6,7 +6,7 @@ Katie Middleton, Andrew Smith, & Julia Spiegel
 
 ![Top main scholia from 312r][il24]
 
-[il24]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.206,0.0781,0.663,0.0848&amp;WID=9000&amp;CVT=JPEG	"Main Top Scholia 312r"
+[il24]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&amp;FIF=/project/homer/pyramidal/VenA/VA312RN-0482.tif&amp;RGN=0.206,0.0781,0.663,0.0848&amp;WID=9000&amp;CVT=JPEG
 
 ---
 
