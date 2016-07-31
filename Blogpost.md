@@ -38,6 +38,6 @@ While contemplating the Aristarchan critical signs that led to this incomplete s
 
 In support of our argument of a conscious, discerning scribe we could create a query to search the HMT database for further examples of multiple scholia commenting on the same line and see which scholion opinion the scribe likely favors in his manuscript text.
 
-Bird, Graeme. “Critical Signs -- Drawing Attention to ‘Special’ Lines of Homer’s Iliad in the Manuscript Venetus A.” ed. Casey Dué. Recapturing a Homeric Legacy: Images and Insights from the Venetus A Manuscript of the Iliad. 2009.
+Bird, Graeme. “Critical Signs -- Drawing Attention to ‘Special’ Lines of Homer’s Iliad in the Manuscript Venetus A.” ed. Casey Dué. _Recapturing a Homeric Legacy: Images and Insights from the Venetus A Manuscript of the Iliad_. 2009.
 
 Katie Middleton, Andrew Smith, Julia Spiegel
